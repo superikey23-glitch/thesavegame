@@ -1,0 +1,30 @@
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\MainWindow.baml
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\MainWindow.g.cs
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\App.g.cs
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game_MarkupCompile.cache
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.g.resources
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The_Game.Properties.Resources.resources
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.csproj.GenerateResource.cache
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\The Game\The Game\bin\Debug\The Game.exe.config
+C:\Users\user\Desktop\The Game\The Game\bin\Debug\The Game.exe
+C:\Users\user\Desktop\The Game\The Game\bin\Debug\The Game.pdb
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.exe
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.pdb
+C:\Users\user\Desktop\The Game\The Game\obj\Debug\The Game.exe.config
+C:\Второй монитор\какаято игра\The Game\The Game\bin\Debug\The Game.exe.config
+C:\Второй монитор\какаято игра\The Game\The Game\bin\Debug\The Game.exe
+C:\Второй монитор\какаято игра\The Game\The Game\bin\Debug\The Game.pdb
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.csproj.AssemblyReference.cache
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.exe.config
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\MainWindow.baml
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\MainWindow.g.cs
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\App.g.cs
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game_MarkupCompile.cache
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.g.resources
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The_Game.Properties.Resources.resources
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.csproj.GenerateResource.cache
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.csproj.CoreCompileInputs.cache
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.exe
+C:\Второй монитор\какаято игра\The Game\The Game\obj\Debug\The Game.pdb

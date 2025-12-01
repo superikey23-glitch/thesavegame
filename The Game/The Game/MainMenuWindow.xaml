@@ -1,0 +1,44 @@
+<Window x:Class="TheGame.MainMenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="The Game"
+        WindowStartupLocation="CenterScreen"
+        Width="800" Height="800"
+        Background="#0A0A0F"
+        KeyDown="Window_KeyDown">
+
+	<Grid>
+		<!-- Счёт -->
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="16">
+			<Rectangle Width="20" Height="20" Fill="Yellow"/>
+			<TextBlock x:Name="ScoreText" Text="0" Foreground="White" FontFamily="Consolas" FontSize="24" Margin="4,0,0,0"/>
+		</StackPanel>
+
+		<!-- Кнопка Play -->
+		<Button x:Name="PlayButton"
+                Content="PLAY"
+                Width="200"
+                Height="60"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Click="PlayButton_Click"/>
+
+		<!-- Радиокнопки сложности -->
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,100,0,0">
+			<Border x:Name="DiffBox1" Width="40" Height="40" BorderBrush="#00FFFF" BorderThickness="3" Margin="8,0" MouseDown="DiffBox_Click"/>
+			<Border x:Name="DiffBox2" Width="40" Height="40" BorderBrush="#00FFFF" BorderThickness="3" Margin="8,0" MouseDown="DiffBox_Click"/>
+			<Border x:Name="DiffBox3" Width="40" Height="40" BorderBrush="#00FFFF" BorderThickness="3" Margin="8,0" MouseDown="DiffBox_Click"/>
+		</StackPanel>
+
+		<!-- Delete Popup -->
+		<Grid x:Name="DeletePopup" Visibility="Collapsed" Background="#80000000">
+			<StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Background="#0A0A0F" Padding="16">
+				<TextBlock Text="Delete?" Foreground="White" FontSize="24" FontFamily="Consolas" Margin="0,0,0,16"/>
+				<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="16,0,0,0">
+					<Button Content="Yes" Click="DeleteYes_Click" Width="80" Height="40"/>
+					<Button Content="No" Click="DeleteNo_Click" Width="80" Height="40"/>
+				</StackPanel>
+			</StackPanel>
+		</Grid>
+	</Grid>
+</Window>
